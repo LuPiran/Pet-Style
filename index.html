@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style - Produtos para Pets com Estilo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="bg-gray-100">
+    <!-- Header -->
+    <header class="bg-white shadow-md">
+      <div
+        class="container mx-auto px-4 py-4 flex justify-between items-center"
+      >
+        <div class="text-2xl font-bold text-blue-600">Pet&Style</div>
+        <nav class="hidden md:flex space-x-4">
+          <a href="#home" class="text-gray-700 hover:text-blue-600">Home</a>
+          <a href="#produtos" class="text-gray-700 hover:text-blue-600"
+            >Produtos</a
+          >
+          <a href="#depoimentos" class="text-gray-700 hover:text-blue-600"
+            >Depoimentos</a
+          >
+          <a href="#contato" class="text-gray-700 hover:text-blue-600"
+            >Contato</a
+          >
+        </nav>
+        <!-- Mobile menu button -->
+        <button
+          id="menu-btn"
+          class="md:hidden text-gray-700 focus:outline-none"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Side Menu -->
+    <div
+      id="side-menu"
+      class="fixed inset-0 z-50 transform -translate-x-full transition-transform duration-300 ease-in-out md:hidden"
+    >
+      <div
+        class="absolute inset-0 bg-black bg-opacity-50"
+        id="menu-overlay"
+      ></div>
+      <div class="relative bg-white w-64 h-full shadow-lg">
+        <div class="p-4">
+          <button id="close-menu" class="text-gray-700 focus:outline-none">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              ></path>
+            </svg>
+          </button>
+        </div>
+        <nav class="px-4">
+          <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600"
+            >Home</a
+          >
+          <a
+            href="#produtos"
+            class="block py-2 text-gray-700 hover:text-blue-600"
+            >Produtos</a
+          >
+          <a
+            href="#depoimentos"
+            class="block py-2 text-gray-700 hover:text-blue-600"
+            >Depoimentos</a
+          >
+          <a
+            href="#contato"
+            class="block py-2 text-gray-700 hover:text-blue-600"
+            >Contato</a
+          >
+        </nav>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <section id="home" class="bg-blue-500 text-white py-20 animate-fade-in">
+      <div class="container mx-auto px-4 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">
+          Bem-vindo à Pet&Style
+        </h1>
+        <p class="text-xl mb-8">Produtos para pets com estilo e qualidade</p>
+        <img
+          src="https://images.unsplash.com/photo-1544568100-847a948585b9?w=800"
+          alt="Pet feliz"
+          class="mx-auto rounded-lg shadow-lg max-w-full h-auto"
+        />
+      </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="py-20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Nossos Produtos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=300"
+              alt="Caminha"
+              class="w-full h-48 object-cover rounded"
+            />
+            <h3 class="text-xl font-semibold mt-4">Caminha Confortável</h3>
+            <p class="text-gray-600 mt-2">
+              Caminha macia e estilosa para seu pet.
+            </p>
+            <p class="text-blue-600 font-bold mt-2">R$ 150,00</p>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=300"
+              alt="Brinquedo"
+              class="w-full h-48 object-cover rounded"
+            />
+            <h3 class="text-xl font-semibold mt-4">Brinquedo Interativo</h3>
+            <p class="text-gray-600 mt-2">
+              Brinquedo que estimula a brincadeira.
+            </p>
+            <p class="text-blue-600 font-bold mt-2">R$ 50,00</p>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1544568100-847a948585b9?w=300"
+              alt="Acessório"
+              class="w-full h-48 object-cover rounded"
+            />
+            <h3 class="text-xl font-semibold mt-4">Coleira Estilosa</h3>
+            <p class="text-gray-600 mt-2">Coleira moderna e confortável.</p>
+            <p class="text-blue-600 font-bold mt-2">R$ 80,00</p>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-lg shadow-md p-6 hover:scale-105 transition-transform duration-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=300"
+              alt="Roupinha"
+              class="w-full h-48 object-cover rounded"
+            />
+            <h3 class="text-xl font-semibold mt-4">Roupinha para Pet</h3>
+            <p class="text-gray-600 mt-2">Roupinha fashion para dias frios.</p>
+            <p class="text-blue-600 font-bold mt-2">R$ 120,00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="bg-gray-200 py-20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Depoimentos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-lg shadow-md p-6 text-center">
+            <p class="text-gray-600">
+              "Adorei os produtos! Meu cachorro ficou super estiloso."
+            </p>
+            <p class="font-semibold mt-4">- Maria Silva</p>
+          </div>
+          <div class="bg-white rounded-lg shadow-md p-6 text-center">
+            <p class="text-gray-600">"Qualidade excelente e entrega rápida."</p>
+            <p class="font-semibold mt-4">- João Pereira</p>
+          </div>
+          <div class="bg-white rounded-lg shadow-md p-6 text-center">
+            <p class="text-gray-600">"Recomendo a todos os amantes de pets!"</p>
+            <p class="font-semibold mt-4">- Ana Costa</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-20">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Contato</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <p class="text-lg mb-4">Entre em contato conosco:</p>
+            <p>Email: contato@petstyle.com</p>
+            <p>Telefone: (11) 99999-9999</p>
+          </div>
+          <form class="bg-white rounded-lg shadow-md p-6">
+            <div class="mb-4">
+              <label class="block text-gray-700">Nome</label>
+              <input type="text" class="w-full px-3 py-2 border rounded" />
+            </div>
+            <div class="mb-4">
+              <label class="block text-gray-700">Email</label>
+              <input type="email" class="w-full px-3 py-2 border rounded" />
+            </div>
+            <div class="mb-4">
+              <label class="block text-gray-700">Mensagem</label>
+              <textarea
+                class="w-full px-3 py-2 border rounded"
+                rows="4"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+            >
+              Enviar
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <script src="js/script.js"></script>
+  </body>
+</html>
